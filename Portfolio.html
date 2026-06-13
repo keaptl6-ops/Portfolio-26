@@ -1,0 +1,1127 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Keya Patel — UI/UX Designer | Portfolio</title>
+<meta name="description" content="Keya Patel — UI/UX & Web Designer. Fresher with internship experience at Tech Elecon (UI/UX) and TLK Industries (Web Development). View projects, skills, case studies, and resume." />
+<meta name="keywords" content="UI UX designer portfolio, web designer, fresher, Figma, graphic design, Tech Elecon, TLK Industries" />
+<meta name="author" content="Keya Patel" />
+<meta property="og:title" content="Keya Patel — UI/UX Designer Portfolio" />
+<meta property="og:description" content="UI/UX & Web Designer creating clean, user-friendly digital experiences. Open to opportunities." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0E0E12;
+  --bg-soft:#15151B;
+  --ink:#F3F2F7;
+  --ink-soft:#9A98A8;
+  --violet:#9B7BFF;
+  --violet-soft:#211C35;
+  --lime:#D4F76A;
+  --stroke:#2A2A33;
+  --card:#16161D;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(0,0,0,0.35);
+  --max:1200px;
+  color-scheme: dark;
+}
+[data-theme="light"]{
+  --bg:#F7F6F2;
+  --bg-soft:#EFEDE6;
+  --ink:#15151B;
+  --ink-soft:#6B6878;
+  --violet:#6E4FE0;
+  --violet-soft:#EAE3FF;
+  --lime:#B9D94C;
+  --stroke:#E0DDD3;
+  --card:#FFFFFF;
+  --shadow:0 8px 30px rgba(20,20,30,0.08);
+  color-scheme: light;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.65;
+  transition:background .3s ease,color .3s ease;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600;letter-spacing:-0.01em;color:var(--ink);}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;display:block;}
+.mono{font-family:'JetBrains Mono',monospace;}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
+ 
+.skip-link{position:absolute;left:-999px;top:0;background:var(--violet);color:#0E0E12;padding:8px 16px;z-index:200;font-weight:600;}
+.skip-link:focus{left:8px;top:8px;}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
+  outline:2px solid var(--lime);outline-offset:3px;
+}
+ 
+/* ===== Header ===== */
+header{
+  position:sticky;top:0;z-index:100;
+  background:color-mix(in srgb, var(--bg) 80%, transparent);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--stroke);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:var(--max);margin:0 auto;}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.25rem;display:flex;align-items:center;gap:10px;}
+.logo .mark{
+  width:30px;height:30px;border-radius:8px;background:var(--violet);color:#0E0E12;
+  display:flex;align-items:center;justify-content:center;font-size:0.85rem;font-weight:700;
+}
+.nav-links{display:flex;gap:30px;list-style:none;align-items:center;}
+.nav-links a{font-size:0.92rem;font-weight:500;color:var(--ink-soft);position:relative;padding:4px 0;transition:color .2s;}
+.nav-links a:hover{color:var(--ink);}
+.nav-links a::after{content:'';position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--lime);transition:width .25s ease;}
+.nav-links a:hover::after{width:100%;}
+.theme-toggle{
+  border:1px solid var(--stroke);background:var(--card);color:var(--ink);
+  width:38px;height:38px;border-radius:50%;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;font-size:1rem;
+  transition:transform .3s ease, background .2s;
+}
+.theme-toggle:hover{transform:rotate(20deg);}
+.menu-toggle{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--ink);}
+@media (max-width:860px){
+  .nav-links{position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;
+    padding:16px 24px;border-bottom:1px solid var(--stroke);gap:16px;display:none;}
+  .nav-links.open{display:flex;}
+  .menu-toggle{display:block;}
+}
+ 
+/* ===== Signature: frame-corner motif ===== */
+.framed{position:relative;border-radius:var(--radius);overflow:hidden;}
+.framed::before,.framed::after,.framed .c2::before,.framed .c2::after{content:'';position:absolute;width:18px;height:18px;border-color:var(--lime);z-index:2;}
+.framed::before{top:10px;left:10px;border-top:2px solid var(--lime);border-left:2px solid var(--lime);}
+.framed::after{bottom:10px;right:10px;border-bottom:2px solid var(--lime);border-right:2px solid var(--lime);}
+ 
+/* ===== Tags ===== */
+.tag{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:'JetBrains Mono',monospace;font-size:0.74rem;font-weight:500;
+  letter-spacing:.06em;text-transform:uppercase;
+  padding:6px 14px;border-radius:100px;
+  border:1px solid var(--stroke);color:var(--ink-soft);
+  background:var(--card);
+}
+.tag .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.4;transform:scale(.8);}}
+ 
+/* ===== Section scaffolding ===== */
+section{padding:100px 0;border-bottom:1px solid var(--stroke);}
+section:last-of-type{border-bottom:none;}
+.section-head{margin-bottom:52px;max-width:680px;}
+.section-head .tag{margin-bottom:18px;}
+.section-head h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:12px;}
+.section-head p{color:var(--ink-soft);font-size:1.05rem;}
+.eyebrow-num{color:var(--violet);}
+ 
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.in{opacity:1;transform:translateY(0);}
+@media (prefers-reduced-motion: reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+  .tag .dot{animation:none;}
+}
+ 
+/* ===== Hero ===== */
+.hero{padding:80px 0 110px;position:relative;overflow:hidden;}
+.hero::before{
+  content:'';position:absolute;top:-180px;right:-180px;width:480px;height:480px;
+  background:radial-gradient(circle, var(--violet-soft) 0%, transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:60px;align-items:center;position:relative;z-index:1;}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:44px;text-align:center;}}
+.hero h1{font-size:clamp(2.6rem,6.5vw,4.4rem);line-height:1.05;margin:18px 0 16px;}
+.hero h1 .accent{color:var(--violet);}
+.hero h1 .lime{color:var(--lime);}
+.headline{font-size:1rem;color:var(--ink-soft);margin-bottom:22px;font-family:'JetBrains Mono',monospace;letter-spacing:.02em;}
+.intro{color:var(--ink-soft);font-size:1.08rem;max-width:540px;margin-bottom:34px;}
+@media (max-width:900px){.intro{margin-left:auto;margin-right:auto;}}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;}
+@media (max-width:900px){.cta-row{justify-content:center;}}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:100px;
+  font-weight:600;font-size:0.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s ease, box-shadow .2s ease, background .2s, color .2s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--lime);color:#0E0E12;box-shadow:0 6px 18px rgba(212,247,106,0.2);}
+.btn-outline{background:transparent;border-color:var(--stroke);color:var(--ink);}
+.btn-outline:hover{border-color:var(--violet);color:var(--violet);}
+.btn-violet{background:var(--violet);color:#fff;box-shadow:0 6px 18px rgba(155,123,255,0.25);}
+ 
+.hero-photo-wrap{display:flex;justify-content:center;}
+.hero-photo{
+  width:300px;height:360px;
+  background:var(--bg-soft);border:1px solid var(--stroke);
+}
+.hero-photo img{width:100%;height:100%;object-fit:cover;}
+ 
+/* ===== About ===== */
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr;}}
+.about-grid p{margin-bottom:16px;color:var(--ink-soft);}
+.value-list{list-style:none;display:flex;flex-direction:column;gap:14px;}
+.value-list li{display:flex;gap:12px;align-items:flex-start;padding:16px 18px;background:var(--card);border:1px solid var(--stroke);border-radius:var(--radius);}
+.value-list .v-num{font-family:'JetBrains Mono',monospace;color:var(--violet);font-weight:600;font-size:0.85rem;flex-shrink:0;}
+.value-list strong{display:block;font-size:0.98rem;margin-bottom:2px;}
+.value-list span.desc{color:var(--ink-soft);font-size:0.9rem;}
+ 
+/* ===== Cards ===== */
+.card{
+  background:var(--card);border:1px solid var(--stroke);border-radius:var(--radius);
+  padding:26px;box-shadow:var(--shadow);transition:transform .25s ease, border-color .25s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:var(--violet);}
+ 
+/* ===== Education ===== */
+.edu-card{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start;}
+.edu-icon{
+  width:52px;height:52px;border-radius:14px;background:var(--violet-soft);color:var(--violet);
+  display:flex;align-items:center;justify-content:center;font-size:1.5rem;flex-shrink:0;
+}
+.edu-meta{display:flex;gap:16px;flex-wrap:wrap;margin:8px 0 12px;font-size:0.88rem;color:var(--ink-soft);}
+.edu-meta span{display:flex;align-items:center;gap:6px;}
+.coursework{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.pill{font-size:0.8rem;background:var(--bg-soft);border:1px solid var(--stroke);padding:5px 12px;border-radius:100px;color:var(--ink-soft);}
+ 
+/* ===== Skills ===== */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;}
+.skill-row{margin-bottom:16px;}
+.skill-row:last-child{margin-bottom:0;}
+.skill-top{display:flex;justify-content:space-between;font-size:0.9rem;margin-bottom:6px;}
+.skill-top span:last-child{color:var(--ink-soft);font-family:'JetBrains Mono',monospace;font-size:0.8rem;}
+.bar{height:7px;background:var(--bg-soft);border-radius:100px;overflow:hidden;border:1px solid var(--stroke);}
+.bar-fill{height:100%;border-radius:100px;background:linear-gradient(90deg,var(--violet),var(--lime));width:0;transition:width 1.2s cubic-bezier(.22,1,.36,1);}
+.soft-skill-pills{display:flex;flex-wrap:wrap;gap:10px;}
+.lang-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--stroke);font-size:0.95rem;}
+.lang-row:last-child{border-bottom:none;}
+.tool-grid{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;}
+.tool-pill{display:flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--stroke);border-radius:100px;font-size:0.85rem;background:var(--bg-soft);}
+ 
+/* ===== Projects ===== */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:28px;}
+.proj-card{padding:0;overflow:hidden;}
+.proj-thumb{width:100%;aspect-ratio:16/10;overflow:hidden;background:var(--bg-soft);}
+.proj-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.proj-card:hover .proj-thumb img{transform:scale(1.05);}
+.proj-body{padding:22px;}
+.proj-body h3{font-size:1.2rem;margin-bottom:6px;}
+.proj-meta{font-size:0.8rem;color:var(--violet);font-family:'JetBrains Mono',monospace;margin-bottom:10px;text-transform:uppercase;letter-spacing:.04em;}
+.proj-body p{color:var(--ink-soft);font-size:0.93rem;margin-bottom:10px;}
+.proj-body .pill-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;}
+.proj-links{display:flex;gap:14px;font-size:0.88rem;font-weight:600;}
+.proj-links a{color:var(--violet);border-bottom:1px solid transparent;transition:border-color .2s;}
+.proj-links a:hover{border-color:var(--violet);}
+.proj-detail{font-size:0.85rem;color:var(--ink-soft);margin-bottom:6px;}
+.proj-detail strong{color:var(--ink);}
+ 
+/* logo / app gallery */
+.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;}
+.mini-card{padding:18px;text-align:center;}
+.mini-card .mini-thumb{width:100%;aspect-ratio:1/1;border-radius:10px;overflow:hidden;margin-bottom:12px;background:var(--bg-soft);}
+.mini-card .mini-thumb img{width:100%;height:100%;object-fit:contain;padding:14px;}
+.mini-card h4{font-size:0.92rem;}
+ 
+/* ===== Timeline (Experience) ===== */
+.timeline{position:relative;padding-left:32px;border-left:2px solid var(--stroke);}
+.tl-item{position:relative;padding-bottom:36px;}
+.tl-item:last-child{padding-bottom:0;}
+.tl-item::before{
+  content:'';position:absolute;left:-39px;top:4px;width:14px;height:14px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--violet);
+}
+.tl-item h3{font-size:1.1rem;}
+.tl-item .role-tag{display:inline-block;font-size:0.72rem;font-family:'JetBrains Mono',monospace;color:var(--lime);background:var(--violet-soft);padding:3px 10px;border-radius:100px;margin-left:8px;vertical-align:middle;}
+.tl-meta{font-size:0.85rem;color:var(--ink-soft);font-family:'JetBrains Mono',monospace;margin:4px 0 10px;}
+.tl-item ul{margin-left:20px;color:var(--ink-soft);font-size:0.93rem;display:flex;flex-direction:column;gap:4px;}
+ 
+/* ===== Certifications & Achievements ===== */
+.cert-grid,.ach-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+.cert-card{display:flex;gap:16px;align-items:flex-start;}
+.cert-icon{font-size:1.4rem;color:var(--lime);flex-shrink:0;}
+.cert-card h4{font-size:1rem;margin-bottom:4px;}
+.cert-card p{font-size:0.85rem;color:var(--ink-soft);margin-bottom:6px;}
+.cert-card a{font-size:0.82rem;font-weight:600;color:var(--violet);}
+.ach-card{text-align:center;}
+.ach-card .ach-icon{font-size:1.8rem;margin-bottom:10px;}
+.ach-card h4{font-size:1rem;margin-bottom:4px;}
+.ach-card p{font-size:0.85rem;color:var(--ink-soft);}
+ 
+/* ===== Resume ===== */
+.resume-box{
+  display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;
+  background:var(--card);border:1px solid var(--stroke);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow);
+}
+@media (max-width:860px){.resume-box{grid-template-columns:1fr;}}
+.resume-preview{
+  border:1px solid var(--stroke);border-radius:10px;padding:24px;background:var(--bg-soft);
+  font-family:'JetBrains Mono',monospace;font-size:0.8rem;color:var(--ink-soft);line-height:1.9;
+}
+.resume-preview .rp-h{color:var(--ink);font-weight:700;font-size:0.95rem;margin-bottom:4px;font-family:'Space Grotesk',sans-serif;}
+.resume-preview hr{border:none;border-top:1px solid var(--stroke);margin:10px 0;}
+ 
+/* ===== Testimonials ===== */
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;}
+.testi-card .quote-mark{font-family:'Space Grotesk',sans-serif;font-size:3rem;color:var(--violet);line-height:1;opacity:.4;margin-bottom:-10px;}
+.testi-card p{color:var(--ink-soft);margin-bottom:16px;}
+.testi-author{display:flex;flex-direction:column;font-size:0.88rem;}
+.testi-author span{color:var(--ink-soft);font-size:0.8rem;}
+ 
+/* ===== Gallery ===== */
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;}
+.gallery-item{
+  aspect-ratio:4/3;border-radius:12px;border:1px solid var(--stroke);overflow:hidden;
+  background:var(--bg-soft);position:relative;
+}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease;}
+.gallery-item:hover img{transform:scale(1.06);}
+.gallery-item .g-label{
+  position:absolute;bottom:0;left:0;right:0;padding:10px 12px;font-size:0.8rem;
+  background:linear-gradient(to top, rgba(0,0,0,.7), transparent);color:#fff;
+}
+ 
+/* ===== Services ===== */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;}
+.service-icon{
+  width:48px;height:48px;border-radius:12px;background:var(--violet-soft);color:var(--violet);
+  display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:14px;
+}
+.service-card h3{font-size:1.05rem;margin-bottom:6px;}
+.service-card p{font-size:0.9rem;color:var(--ink-soft);}
+ 
+/* ===== Blogs ===== */
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;}
+.blog-card .blog-date{font-size:0.78rem;font-family:'JetBrains Mono',monospace;color:var(--lime);margin-bottom:8px;}
+.blog-card h3{font-size:1.05rem;margin-bottom:8px;}
+.blog-card p{font-size:0.9rem;color:var(--ink-soft);margin-bottom:12px;}
+.blog-card a{font-size:0.85rem;font-weight:600;color:var(--violet);}
+ 
+/* ===== Career Goals ===== */
+.goals-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;}
+.goal-card .goal-label{font-family:'JetBrains Mono',monospace;font-size:0.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--violet);margin-bottom:10px;}
+.goal-card ul{margin-left:18px;color:var(--ink-soft);font-size:0.93rem;display:flex;flex-direction:column;gap:6px;}
+.interest-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+ 
+/* ===== Contact ===== */
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr;}}
+.contact-info-list{display:flex;flex-direction:column;gap:18px;margin-top:24px;}
+.contact-info-item{display:flex;gap:14px;align-items:center;}
+.contact-info-item .ci-icon{
+  width:44px;height:44px;border-radius:12px;background:var(--violet-soft);color:var(--violet);
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;
+}
+.contact-info-item strong{display:block;font-size:0.95rem;}
+.contact-info-item span{color:var(--ink-soft);font-size:0.88rem;}
+.social-row{display:flex;gap:12px;margin-top:24px;}
+.social-row a{
+  width:42px;height:42px;border-radius:50%;border:1px solid var(--stroke);background:var(--card);
+  display:flex;align-items:center;justify-content:center;font-size:1rem;transition:all .2s;
+}
+.social-row a:hover{background:var(--violet);color:#fff;border-color:var(--violet);transform:translateY(-3px);}
+ 
+form.contact-form{display:flex;flex-direction:column;gap:16px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+@media (max-width:560px){.form-row{grid-template-columns:1fr;}}
+label{font-size:0.85rem;font-weight:600;margin-bottom:6px;display:block;}
+input,textarea{
+  width:100%;padding:12px 14px;border:1px solid var(--stroke);border-radius:10px;
+  background:var(--card);color:var(--ink);font-family:'Inter',sans-serif;font-size:0.95rem;
+  transition:border-color .2s;
+}
+input:focus,textarea:focus{border-color:var(--violet);}
+textarea{resize:vertical;min-height:120px;}
+ 
+/* ===== Footer ===== */
+footer{padding:48px 0 32px;background:var(--bg-soft);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:32px;}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;gap:28px;}}
+.footer-grid h4{font-size:0.95rem;margin-bottom:14px;}
+.footer-grid p{color:var(--ink-soft);font-size:0.88rem;}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.footer-links a{color:var(--ink-soft);font-size:0.88rem;transition:color .2s;}
+.footer-links a:hover{color:var(--violet);}
+.footer-bottom{
+  border-top:1px solid var(--stroke);padding-top:24px;display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:12px;font-size:0.82rem;color:var(--ink-soft);
+}
+ 
+/* Back to top */
+.back-top{
+  position:fixed;bottom:24px;right:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--violet);color:#fff;border:none;display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(155,123,255,0.35);
+  opacity:0;pointer-events:none;transition:opacity .3s ease, transform .2s ease;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+ 
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+ 
+<header>
+  <nav class="nav" aria-label="Primary">
+    <a href="#home" class="logo"><span class="mark" aria-hidden="true">KP</span> Keya Patel</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button class="theme-toggle" id="themeToggle" aria-label="Toggle light mode">☀️</button></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </nav>
+</header>
+ 
+<main id="main">
+ 
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag"><span class="dot" aria-hidden="true"></span> Available for Work</span>
+      <h1>Hey, I'm <span class="accent">Keya Patel</span> —<br/>I design <span class="lime">interfaces</span> people enjoy using.</h1>
+      <p class="headline">UI/UX Designer · Web Designer · Graphic Designer · Open to Opportunities</p>
+      <p class="intro">
+        A design graduate with hands-on internship experience turning ideas into clean, user-friendly websites,
+        apps, and brand visuals. I focus on clarity, usability, and detail — and I love the process of taking a
+        rough idea all the way to a polished interface.
+      </p>
+      <div class="cta-row">
+        <a href="#resume" class="btn btn-primary">📄 Download Resume</a>
+        <a href="#projects" class="btn btn-outline">🎨 View Work</a>
+        <a href="#contact" class="btn btn-violet">🤝 Hire Me</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="hero-photo framed">
+        <img src="https://keyu046-del.github.io/Portfolio_/photo.jpg" alt="Portrait of Keya Patel" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">01</span> · About Me</span>
+      <h2>A little about how I design</h2>
+      <p>My summary, objectives, strengths, and the way I approach every project.</p>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>
+          I'm a design graduate specialising in UI/UX, web design, and graphic design. I enjoy the full spectrum
+          of visual design work — from wireframes and user flows to high-fidelity mockups, logos, and posters.
+          My internship at <strong>Tech Elecon, Anand</strong> gave me real client exposure designing interfaces for
+          live products, while my time at <strong>TLK Industries</strong> let me see designs through to functioning
+          web pages — an experience that sharpened my understanding of design-to-development handoff.
+        </p>
+        <p>
+          <strong>Career objective:</strong> To grow as a UI/UX designer in a team where I can contribute to
+          meaningful products, learn from experienced designers and developers, and continuously sharpen my
+          craft through real-world projects.
+        </p>
+        <p>
+          I care about the small details — spacing, contrast, consistency — because I believe good design is felt
+          before it's noticed. I'm equally comfortable presenting ideas to stakeholders and refining pixels in Figma.
+        </p>
+      </div>
+      <ul class="value-list reveal">
+        <li>
+          <span class="v-num">①</span>
+          <div><strong>User-First Thinking</strong><span class="desc">Every design decision starts with the person who'll use it.</span></div>
+        </li>
+        <li>
+          <span class="v-num">②</span>
+          <div><strong>Attention to Detail</strong><span class="desc">Consistent spacing, typography, and visual hierarchy across every screen.</span></div>
+        </li>
+        <li>
+          <span class="v-num">③</span>
+          <div><strong>Adaptability</strong><span class="desc">Comfortable switching between branding, UI, and web design tasks.</span></div>
+        </li>
+        <li>
+          <span class="v-num">④</span>
+          <div><strong>Collaborative Mindset</strong><span class="desc">Works closely with developers to ensure designs translate well to code.</span></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+ 
+<!-- EDUCATION -->
+<section id="education">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">02</span> · Education</span>
+      <h2>Academic background</h2>
+      <p>Where I studied design and what I focused on.</p>
+    </div>
+    <div class="edu-card card reveal">
+      <div class="edu-icon" aria-hidden="true">🎓</div>
+      <div>
+        <h3>Bachelor's in Design / BCA (Design Specialisation)</h3>
+        <div class="edu-meta">
+          <span>🏫 Anand, Gujarat</span>
+          <span>📅 Graduated: 2026</span>
+          <span>🏆 Distinction</span>
+        </div>
+        <p style="color:var(--ink-soft);font-size:0.93rem;">
+          Focused coursework in visual design, human-computer interaction, and front-end fundamentals.
+          Actively contributed design work for college fest branding and event posters.
+        </p>
+        <div class="coursework">
+          <span class="pill">UI/UX Design Principles</span>
+          <span class="pill">Typography & Visual Communication</span>
+          <span class="pill">HTML, CSS & Web Basics</span>
+          <span class="pill">Design Thinking</span>
+          <span class="pill">Branding & Identity Design</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">03</span> · Skills</span>
+      <h2>Tools & abilities</h2>
+      <p>The design tools, technical skills, and soft skills I bring to a team.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="card reveal">
+        <h3 style="font-size:1.05rem;margin-bottom:16px;">Design Skills</h3>
+        <div class="skill-row"><div class="skill-top"><span>UI Design (Figma)</span><span>92%</span></div><div class="bar"><div class="bar-fill" data-w="92"></div></div></div>
+        <div class="skill-row"><div class="skill-top"><span>UX / Wireframing</span><span>85%</span></div><div class="bar"><div class="bar-fill" data-w="85"></div></div></div>
+        <div class="skill-row"><div class="skill-top"><span>Graphic & Logo Design</span><span>88%</span></div><div class="bar"><div class="bar-fill" data-w="88"></div></div></div>
+        <div class="skill-row"><div class="skill-top"><span>HTML & CSS</span><span>75%</span></div><div class="bar"><div class="bar-fill" data-w="75"></div></div></div>
+        <div class="skill-row"><div class="skill-top"><span>Responsive Web Design</span><span>78%</span></div><div class="bar"><div class="bar-fill" data-w="78"></div></div></div>
+      </div>
+      <div class="card reveal">
+        <h3 style="font-size:1.05rem;margin-bottom:16px;">Soft Skills</h3>
+        <div class="soft-skill-pills">
+          <span class="pill">Communication</span>
+          <span class="pill">Creativity</span>
+          <span class="pill">Problem Solving</span>
+          <span class="pill">Time Management</span>
+          <span class="pill">Collaboration</span>
+          <span class="pill">Attention to Detail</span>
+          <span class="pill">Adaptability</span>
+          <span class="pill">Feedback Handling</span>
+        </div>
+        <h3 style="font-size:1.05rem;margin:24px 0 12px;">Languages</h3>
+        <div class="lang-row"><span>English</span><span class="mono" style="color:var(--ink-soft);font-size:0.85rem;">Fluent</span></div>
+        <div class="lang-row"><span>Hindi</span><span class="mono" style="color:var(--ink-soft);font-size:0.85rem;">Native</span></div>
+        <div class="lang-row"><span>Gujarati</span><span class="mono" style="color:var(--ink-soft);font-size:0.85rem;">Native</span></div>
+        <h3 style="font-size:1.05rem;margin:24px 0 4px;">Tools</h3>
+        <div class="tool-grid">
+          <span class="tool-pill">🎨 Figma</span>
+          <span class="tool-pill">🖌️ Adobe Photoshop</span>
+          <span class="tool-pill">✏️ Adobe Illustrator</span>
+          <span class="tool-pill">💻 VS Code</span>
+          <span class="tool-pill">📁 Canva</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- PROJECTS / WORK -->
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">04</span> · Projects</span>
+      <h2>Selected work</h2>
+      <p>Web design, UI/UX, and branding projects from coursework, internships, and personal practice.</p>
+    </div>
+    <div class="projects-grid">
+      <div class="card proj-card reveal">
+        <div class="proj-thumb"><img src="https://keyu046-del.github.io/Portfolio_/stylemart.png" alt="StyleMart e-commerce website design" loading="lazy"></div>
+        <div class="proj-body">
+          <h3>StyleMart E-Commerce</h3>
+          <div class="proj-meta">Web & UI Design · Personal Project</div>
+          <p>A modern fashion e-commerce platform concept featuring a 30% off promotion banner and a curated
+            product collection layout, designed for clarity and quick browsing.</p>
+          <div class="proj-detail"><strong>Tools:</strong> Figma, Photoshop</div>
+          <div class="proj-detail"><strong>Challenge:</strong> Designing a product grid that stays scannable across screen sizes.</div>
+          <div class="proj-detail"><strong>Outcome:</strong> A reusable e-commerce template with a clean visual hierarchy and consistent spacing system.</div>
+          <div class="pill-row"><span class="pill">UI Design</span><span class="pill">E-Commerce</span><span class="pill">Figma</span></div>
+          <div class="proj-links">
+            <a href="https://keyu046-del.github.io/Portfolio_/" target="_blank" rel="noopener">View Case Study →</a>
+          </div>
+        </div>
+      </div>
+      <div class="card proj-card reveal">
+        <div class="proj-thumb"><img src="https://keyu046-del.github.io/Portfolio_/website2.png" alt="A&K Nail Studio website design" loading="lazy"></div>
+        <div class="proj-body">
+          <h3>A&K Nail Studio — Website Design</h3>
+          <div class="proj-meta">Web Design · Client Project</div>
+          <p>A full website design and build for a nail studio, showcasing services, a booking call-to-action,
+            and a soft, elegant visual style aligned with the brand.</p>
+          <div class="proj-detail"><strong>Tech used:</strong> Figma, HTML, CSS</div>
+          <div class="proj-detail"><strong>Challenge:</strong> Translating a soft, feminine brand identity into a clean web layout.</div>
+          <div class="proj-detail"><strong>Outcome:</strong> Live website delivered and deployed for the client.</div>
+          <div class="pill-row"><span class="pill">Web Design</span><span class="pill">HTML</span><span class="pill">CSS</span></div>
+          <div class="proj-links">
+            <a href="https://keyu046-del.github.io/A-K-Nail-Studio/" target="_blank" rel="noopener">Live Demo →</a>
+            <a href="#" target="_blank" rel="noopener">GitHub Repo →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- LOGO DESIGN -->
+<section id="logo-design">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">05</span> · Logo Design</span>
+      <h2>Brand marks & logos</h2>
+      <p>Identity design work for personal and client projects.</p>
+    </div>
+    <div class="mini-grid">
+      <div class="card mini-card reveal">
+        <div class="mini-thumb"><img src="https://keyu046-del.github.io/Portfolio_/logo01.png" alt="Luxury Nails logo design" loading="lazy"></div>
+        <h4>Luxury Nails</h4>
+      </div>
+      <div class="card mini-card reveal">
+        <div class="mini-thumb"><img src="https://keyu046-del.github.io/Portfolio_/logo02.png" alt="StyleMart logo design" loading="lazy"></div>
+        <h4>StyleMart</h4>
+      </div>
+      <div class="card mini-card reveal">
+        <div class="mini-thumb"><img src="https://keyu046-del.github.io/Portfolio_/logo03.png" alt="A&K Nails logo design" loading="lazy"></div>
+        <h4>A&K Nails</h4>
+      </div>
+      <div class="card mini-card reveal">
+        <div class="mini-thumb"><img src="https://keyu046-del.github.io/Portfolio_/logo04.png" alt="StyleMart alternate logo design" loading="lazy"></div>
+        <h4>StyleMart (Alt)</h4>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- APP DESIGN -->
+<section id="app-design">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">06</span> · App Design</span>
+      <h2>Mobile app interfaces</h2>
+      <p>UI screens designed for mobile-first experiences.</p>
+    </div>
+    <div class="mini-grid">
+      <div class="card mini-card reveal">
+        <div class="mini-thumb"><img src="https://keyu046-del.github.io/Portfolio_/app1.png" alt="Mobile app interface design 1" loading="lazy"></div>
+        <h4>App Interface 01</h4>
+      </div>
+      <div class="card mini-card reveal">
+        <div class="mini-thumb"><img src="https://keyu046-del.github.io/Portfolio_/app2.png" alt="Mobile app interface design 2" loading="lazy"></div>
+        <h4>App Interface 02</h4>
+      </div>
+      <div class="card mini-card reveal">
+        <div class="mini-thumb"><img src="https://keyu046-del.github.io/Portfolio_/app3.png" alt="Mobile app interface design 3" loading="lazy"></div>
+        <h4>App Interface 03</h4>
+      </div>
+      <div class="card mini-card reveal">
+        <div class="mini-thumb"><img src="https://keyu046-del.github.io/Portfolio_/app4.png" alt="Mobile app interface design 4" loading="lazy"></div>
+        <h4>App Interface 04</h4>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">07</span> · Internships & Experience</span>
+      <h2>Where I've applied my skills</h2>
+      <p>Internship experience, leadership roles, and what I learned in each.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <h3>UI/UX Design Intern <span class="role-tag">Tech Elecon</span></h3>
+        <div class="tl-meta">Tech Elecon, Anand · 2025 – 2026</div>
+        <ul>
+          <li>Designed wireframes and high-fidelity UI screens in Figma for internal and client-facing tools.</li>
+          <li>Conducted basic usability reviews and iterated designs based on team feedback.</li>
+          <li>Created a component library to maintain visual consistency across screens.</li>
+          <li>Collaborated with developers to ensure pixel-accurate implementation of designs.</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <h3>Web Development Intern <span class="role-tag">TLK Industries</span></h3>
+        <div class="tl-meta">TLK Industries · 2025</div>
+        <ul>
+          <li>Converted Figma designs into responsive HTML, CSS, and basic JavaScript pages.</li>
+          <li>Worked on layout fixes, cross-browser testing, and performance improvements.</li>
+          <li>Gained hands-on understanding of the design-to-development handoff process.</li>
+          <li>Assisted in maintaining and updating company website content.</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <h3>Freelance Design Projects</h3>
+        <div class="tl-meta">Self-employed · 2024 – Present</div>
+        <ul>
+          <li>Delivered logo and website design for A&K Nail Studio (live site).</li>
+          <li>Designed promotional posters and social media creatives for small local businesses.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">08</span> · Certifications</span>
+      <h2>Courses & training</h2>
+      <p>Self-driven learning to keep my design skills industry-ready.</p>
+    </div>
+    <div class="cert-grid">
+      <div class="card cert-card reveal">
+        <span class="cert-icon" aria-hidden="true">🎨</span>
+        <div>
+          <h4>UI/UX Design Specialisation</h4>
+          <p>Google / Coursera · Completed 2025</p>
+          <a href="#" target="_blank" rel="noopener">Verify Certificate →</a>
+        </div>
+      </div>
+      <div class="card cert-card reveal">
+        <span class="cert-icon" aria-hidden="true">🖌️</span>
+        <div>
+          <h4>Figma for UI Design — Beginner to Pro</h4>
+          <p>Udemy · Completed 2025</p>
+          <a href="#" target="_blank" rel="noopener">Verify Certificate →</a>
+        </div>
+      </div>
+      <div class="card cert-card reveal">
+        <span class="cert-icon" aria-hidden="true">💻</span>
+        <div>
+          <h4>Responsive Web Design</h4>
+          <p>freeCodeCamp · Completed 2024</p>
+          <a href="#" target="_blank" rel="noopener">Verify Certificate →</a>
+        </div>
+      </div>
+      <div class="card cert-card reveal">
+        <span class="cert-icon" aria-hidden="true">📐</span>
+        <div>
+          <h4>Workshop: Design Systems & Component Libraries</h4>
+          <p>College Design Cell · Attended 2025</p>
+          <a href="#" target="_blank" rel="noopener">View Certificate →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">09</span> · Achievements</span>
+      <h2>Moments I'm proud of</h2>
+      <p>Recognition from internships and design competitions.</p>
+    </div>
+    <div class="ach-grid">
+      <div class="card ach-card reveal">
+        <div class="ach-icon">🏅</div>
+        <h4>Best Design Intern</h4>
+        <p>Tech Elecon, Anand — 2026</p>
+      </div>
+      <div class="card ach-card reveal">
+        <div class="ach-icon">🥇</div>
+        <h4>1st Place — College Poster Design Contest</h4>
+        <p>2025</p>
+      </div>
+      <div class="card ach-card reveal">
+        <div class="ach-icon">🌐</div>
+        <h4>Live Client Website Delivered</h4>
+        <p>A&K Nail Studio — Deployed 2025</p>
+      </div>
+      <div class="card ach-card reveal">
+        <div class="ach-icon">📣</div>
+        <h4>Appreciation Note</h4>
+        <p>TLK Industries — for fast turnaround on layout fixes</p>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- RESUME -->
+<section id="resume">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">10</span> · Resume</span>
+      <h2>ATS-friendly resume</h2>
+      <p>A clean, keyword-optimised, single-column resume ready for applicant tracking systems.</p>
+    </div>
+    <div class="resume-box reveal">
+      <div class="resume-preview">
+        <div class="rp-h">KEYA PATEL</div>
+        Anand, Gujarat · keyu046@gmail.com · +91 98XXX XXXXX<br/>
+        linkedin.com/in/keyapatel · github.com/keyu046-del
+        <hr/>
+        <strong>SUMMARY</strong><br/>
+        UI/UX & Web Designer with internship experience in product design
+        (Tech Elecon) and web development (TLK Industries). Skilled in
+        Figma, responsive design, and brand identity.
+        <hr/>
+        <strong>EXPERIENCE</strong><br/>
+        UI/UX Design Intern — Tech Elecon, Anand — 2025–2026<br/>
+        Web Development Intern — TLK Industries — 2025
+        <hr/>
+        <strong>EDUCATION</strong><br/>
+        Bachelor's in Design — Anand, Gujarat — 2026
+        <hr/>
+        <strong>SKILLS</strong><br/>
+        Figma · UI/UX Design · HTML/CSS · Wireframing · Branding
+        <hr/>
+        <strong>CERTIFICATIONS</strong><br/>
+        UI/UX Design (Coursera) · Figma (Udemy) · Responsive Web Design (freeCodeCamp)
+      </div>
+      <div>
+        <h3 style="margin-bottom:12px;">Why this resume works</h3>
+        <ul style="color:var(--ink-soft);font-size:0.93rem;margin-left:20px;display:flex;flex-direction:column;gap:8px;margin-bottom:24px;">
+          <li>Single-column layout — fully parsable by ATS software.</li>
+          <li>Standard section headings (Summary, Experience, Education, Skills).</li>
+          <li>Design-industry keywords matched to job descriptions.</li>
+          <li>No graphics, tables, or columns that confuse parsers.</li>
+        </ul>
+        <a href="#" class="btn btn-primary">📄 Download Resume (PDF)</a>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">11</span> · Testimonials</span>
+      <h2>What others say</h2>
+      <p>Feedback from internship mentors and faculty.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="card testi-card reveal">
+        <div class="quote-mark" aria-hidden="true">“</div>
+        <p>Keya picked up our design system quickly and consistently delivered polished, well-thought-out UI
+          screens. Great eye for detail and always open to feedback.</p>
+        <div class="testi-author"><strong>Design Lead</strong><span>Tech Elecon, Anand</span></div>
+      </div>
+      <div class="card testi-card reveal">
+        <div class="quote-mark" aria-hidden="true">“</div>
+        <p>She bridged the gap between design and code really well — her Figma files were clean and easy to
+          implement, which saved our development team a lot of time.</p>
+        <div class="testi-author"><strong>Project Manager</strong><span>TLK Industries</span></div>
+      </div>
+      <div class="card testi-card reveal">
+        <div class="quote-mark" aria-hidden="true">“</div>
+        <p>Keya's design work consistently stood out for its clarity and creativity. A reliable, detail-oriented
+          student with a strong design sense.</p>
+        <div class="testi-author"><strong>Faculty Mentor</strong><span>Design Department</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">12</span> · Portfolio Gallery</span>
+      <h2>Visual showcase</h2>
+      <p>Posters, design work, and project visuals.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal">
+        <img src="https://keyu046-del.github.io/Portfolio_/porsche-poster.png" alt="High-performance car poster design campaign" loading="lazy">
+        <div class="g-label">Poster Design — Car Campaign</div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="https://keyu046-del.github.io/Portfolio_/stylemart.png" alt="StyleMart e-commerce design" loading="lazy">
+        <div class="g-label">StyleMart — Web Design</div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="https://keyu046-del.github.io/Portfolio_/website2.png" alt="A&K Nail Studio website" loading="lazy">
+        <div class="g-label">A&K Nail Studio — Website</div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="https://keyu046-del.github.io/Portfolio_/app1.png" alt="Mobile app interface design" loading="lazy">
+        <div class="g-label">App UI — Screen 01</div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="https://keyu046-del.github.io/Portfolio_/logo02.png" alt="StyleMart logo design" loading="lazy">
+        <div class="g-label">Logo — StyleMart</div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="https://keyu046-del.github.io/Portfolio_/logo01.png" alt="Luxury Nails logo design" loading="lazy">
+        <div class="g-label">Logo — Luxury Nails</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">13</span> · Services</span>
+      <h2>How I can help</h2>
+      <p>Design services I offer as a freelancer or entry-level designer.</p>
+    </div>
+    <div class="services-grid">
+      <div class="card service-card reveal">
+        <div class="service-icon">🖥️</div>
+        <h3>UI/UX Design</h3>
+        <p>Wireframes, prototypes, and polished UI screens for web and mobile.</p>
+      </div>
+      <div class="card service-card reveal">
+        <div class="service-icon">🌐</div>
+        <h3>Web Design & Development</h3>
+        <p>Responsive websites designed in Figma and built with HTML/CSS.</p>
+      </div>
+      <div class="card service-card reveal">
+        <div class="service-icon">🏷️</div>
+        <h3>Logo & Brand Identity</h3>
+        <p>Logos, colour palettes, and visual identity kits for small businesses.</p>
+      </div>
+      <div class="card service-card reveal">
+        <div class="service-icon">📰</div>
+        <h3>Poster & Social Media Design</h3>
+        <p>Eye-catching posters and creatives for campaigns and events.</p>
+      </div>
+      <div class="card service-card reveal">
+        <div class="service-icon">🛠️</div>
+        <h3>Design Support & Revisions</h3>
+        <p>Quick turnaround for design fixes, resizing, and asset preparation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- BLOGS -->
+<section id="blogs">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">14</span> · Blogs & Insights</span>
+      <h2>My learning journey</h2>
+      <p>Notes and reflections from my design path so far.</p>
+    </div>
+    <div class="blog-grid">
+      <div class="card blog-card reveal">
+        <div class="blog-date">2026</div>
+        <h3>What I Learned Designing for a Real Client</h3>
+        <p>Reflections from designing and shipping the A&K Nail Studio website.</p>
+        <a href="#">Read More →</a>
+      </div>
+      <div class="card blog-card reveal">
+        <div class="blog-date">2025</div>
+        <h3>From Figma to Code: My TLK Industries Internship</h3>
+        <p>How working with developers changed the way I design.</p>
+        <a href="#">Read More →</a>
+      </div>
+      <div class="card blog-card reveal">
+        <div class="blog-date">2025</div>
+        <h3>Building My First Component Library</h3>
+        <p>Lessons from creating a reusable design system at Tech Elecon.</p>
+        <a href="#">Read More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- CAREER GOALS -->
+<section id="goals">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">15</span> · Career Goals</span>
+      <h2>Where I'm headed</h2>
+      <p>My roadmap for growing as a designer.</p>
+    </div>
+    <div class="goals-grid">
+      <div class="card goal-card reveal">
+        <div class="goal-label">Short-Term (0–2 years)</div>
+        <ul>
+          <li>Join a product team as a UI/UX Designer.</li>
+          <li>Deepen my skills in design systems and accessibility.</li>
+          <li>Build a stronger case-study-driven portfolio.</li>
+        </ul>
+      </div>
+      <div class="card goal-card reveal">
+        <div class="goal-label">Long-Term (3–5 years)</div>
+        <ul>
+          <li>Grow into a Product Designer or Design Lead role.</li>
+          <li>Mentor junior designers and interns.</li>
+          <li>Contribute to design strategy, not just execution.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="interest-pills reveal">
+      <span class="pill">Product Design</span>
+      <span class="pill">Design Systems</span>
+      <span class="pill">Branding</span>
+      <span class="pill">Front-End Collaboration</span>
+      <span class="pill">Motion Design</span>
+    </div>
+  </div>
+</section>
+ 
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag"><span class="eyebrow-num">16</span> · Contact</span>
+      <h2>Let's work together</h2>
+      <p>Open to full-time roles, internships, and freelance design projects.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <span class="ci-icon">✉️</span>
+            <div><strong>Email</strong><span>keyu046@gmail.com</span></div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">📞</span>
+            <div><strong>Phone</strong><span>+91 98XXX XXXXX</span></div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">📍</span>
+            <div><strong>Location</strong><span>Anand, Gujarat, India</span></div>
+          </div>
+        </div>
+        <div class="social-row">
+          <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
+          <a href="https://github.com/keyu046-del" aria-label="GitHub" target="_blank" rel="noopener">gh</a>
+          <a href="#" aria-label="Behance" target="_blank" rel="noopener">Be</a>
+          <a href="#" aria-label="Instagram" target="_blank" rel="noopener">ig</a>
+        </div>
+      </div>
+      <form class="contact-form reveal" aria-label="Contact form">
+        <div class="form-row">
+          <div>
+            <label for="cf-name">Full Name</label>
+            <input id="cf-name" name="name" type="text" placeholder="Your name" required>
+          </div>
+          <div>
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div>
+          <label for="cf-subject">Subject</label>
+          <input id="cf-subject" name="subject" type="text" placeholder="What's this about?">
+        </div>
+        <div>
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" placeholder="Write your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+ 
+</main>
+ 
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="logo"><span class="mark" aria-hidden="true">KP</span> Keya Patel</a>
+        <p style="margin-top:12px;">UI/UX & Web Designer with internship experience at Tech Elecon (UI/UX) and
+          TLK Industries (Web Development). Open to design opportunities.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Work</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Statement</a></li>
+          <li><a href="#">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Keya Patel. All rights reserved.</span>
+      <span>Designed & built with care</span>
+    </div>
+  </div>
+</footer>
+ 
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+ 
+<script>
+const themeToggle = document.getElementById('themeToggle');
+const root = document.documentElement;
+function applyTheme(t){
+  root.setAttribute('data-theme', t);
+  themeToggle.textContent = t === 'light' ? '🌙' : '☀️';
+  localStorage.setItem('theme', t);
+}
+applyTheme(localStorage.getItem('theme') || 'dark');
+themeToggle.addEventListener('click', () => {
+  applyTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
+});
+ 
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+menuToggle.addEventListener('click', () => {
+  const open = navLinks.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded', open);
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+ 
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('in');
+      entry.target.querySelectorAll('.bar-fill').forEach(bar => {
+        bar.style.width = bar.dataset.w + '%';
+      });
+      observer.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.15});
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+ 
+const backTop = document.getElementById('backTop');
+window.addEventListener('scroll', () => {
+  backTop.classList.toggle('show', window.scrollY > 500);
+});
+backTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+ 
+document.querySelector('.contact-form').addEventListener('submit', e => {
+  e.preventDefault();
+  alert('Thanks for reaching out! This is a demo form — connect it to a service like Formspree or EmailJS to receive messages.');
+});
+</script>
+</body>
+</html>
